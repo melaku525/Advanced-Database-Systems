@@ -455,4 +455,19 @@ Finish Session 2 by committing:
 COMMIT;
 
 
+## 6. Additional Exercises
 
+Complete the following exercises independently.
+
+**Exercise 1:** Create a third account named Account C with an initial balance of 2,000 Birr.
+
+**Exercise 2:** Transfer 250 Birr from Account C to Account A using a transaction.
+
+**Exercise 3:** Attempt to withdraw more money than the available balance. Observe how the CHECK constraint prevents a negative balance.
+
+**Exercise 4:** Use ROLLBACK to cancel a transaction that contains multiple UPDATE statements.
+
+
+**Exercise 5:** Compare READ COMMITTED and REPEATABLE READ using two PostgreSQL sessions.
+
+**Exercise 6:** Demonstrate how `SELECT ... FOR UPDATE`, `LOCK TABLE ... IN EXCLUSIVE MODE` prevents conflicting updates from proceeding simultaneously.
