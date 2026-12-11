@@ -746,3 +746,21 @@ Amina now receives the privileges of the cashier role rather than the receptioni
 | `staff_mekdes` | Cashier | Record payments |
 
 **Key point:** RBAC simplifies administration by managing permissions centrally through roles. When an employee changes job, the administrator can change role membership instead of modifying many individual grants.
+
+
+## Activity 1: MAC;
+1. Create a user named lab_hermela.
+2. Allow the user to view laboratory requests.
+3. Allow the user to insert laboratory results.
+4. Test the permissions;
+
+
+## Activity 2: RBAC;
+1. Create a role named role_pharmacist.
+2. Grant the role permission to view patients.
+3. Create a login user named pharmacist_abebe.
+4. Assign pharmacist_abebe to role_pharmacist.
+5. Test whether the pharmacist can access billing information.
+6. Assign another user to the pharmacist role.
+7. Revoke the pharmacist role from pharmcist_abebe.
+8. Explain why RBAC simplifies database permission management.
